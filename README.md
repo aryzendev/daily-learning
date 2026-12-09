@@ -18,3 +18,4 @@ days/YYYY-MM-DD-<mavzu>/
 
 | Sana | Yo'nalish | Mavzu |
 |------|-----------|-------|
+| 2026-12-09 | Algoritm va MT | [Stack kalkulyator (Shunting-yard)](days/2026-12-09-stack-kalkulyator) |
