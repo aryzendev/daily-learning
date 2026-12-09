@@ -19,3 +19,4 @@ days/YYYY-MM-DD-<mavzu>/
 | Sana | Yo'nalish | Mavzu |
 |------|-----------|-------|
 | 2026-12-09 | Algoritm va MT | [Stack kalkulyator (Shunting-yard)](days/2026-12-09-stack-kalkulyator) |
+| 2026-12-09 | Kichik amaliy loyiha | [Todo CLI (argparse + JSON)](days/2026-12-09-todo-cli) |

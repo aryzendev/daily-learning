@@ -1,7 +1,8 @@
 # Progress
 
-Navbatdagi yo'nalish: 2 (Kichik amaliy loyiha)
+Navbatdagi yo'nalish: 3 (Texnologiya darsi)
 
 | Sana | Yo'nalish | Mavzu | Papka |
 |------|-----------|-------|-------|
 | 2026-12-09 | 1 (Algoritm va MT) | Stack kalkulyator (Shunting-yard) | [days/2026-12-09-stack-kalkulyator](days/2026-12-09-stack-kalkulyator) |
+| 2026-12-09 | 2 (Kichik amaliy loyiha) | Todo CLI (argparse + JSON) | [days/2026-12-09-todo-cli](days/2026-12-09-todo-cli) |
