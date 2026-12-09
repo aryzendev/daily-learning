@@ -1,6 +1,9 @@
 # Progress
 
-Navbatdagi yo'nalish: 3 (Texnologiya darsi)
+Navbatdagi yo'nalish: 1 (Klassik ML)
+
+> 2026-12-10 dan boshlab repo Machine Learning va Deep Learning'ga bag'ishlanadi.
+> Yo'nalishlar: 1 — Klassik ML, 2 — Deep Learning, 3 — Amaliy loyiha / matematik asos.
 
 | Sana | Yo'nalish | Mavzu | Papka |
 |------|-----------|-------|-------|

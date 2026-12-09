@@ -1,6 +1,6 @@
 # Daily Learning
 
-Har kuni bitta amaliy dasturlash ishi: kod, testlar, kunlik hisobot va o'rgatuvchi PDF qo'llanma.
+Har kuni bitta Machine Learning / Deep Learning mavzusi: noldan yozilgan kod, testlar, grafiklar, kunlik hisobot va o'zbek tilidagi o'rgatuvchi PDF qo'llanma.
 
 ## Tuzilma
 
