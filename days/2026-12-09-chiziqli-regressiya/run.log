@@ -1,0 +1,7 @@
+Normal tenglama              test MSE=  2848.31  R2=0.4849
+Gradient tushish             test MSE=  2843.01  R2=0.4859
+sklearn LinearRegression     test MSE=  2848.31  R2=0.4849
+Ridge (noldan, a=0.1)        test MSE=  2814.77  R2=0.4910
+sklearn Ridge                test MSE=  2814.77  R2=0.4910
+max |w_normal - w_sklearn| = 1.4566126083082054e-12
+max |w_gd - w_normal|      = 15.838441998685386

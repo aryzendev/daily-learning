@@ -37,7 +37,7 @@ def build(md_path):
     css = CSS + HtmlFormatter(style="default").get_style_defs(".codehilite")
     html = f"<html><head><meta charset='utf-8'><style>{css}</style></head><body>{body}</body></html>"
     out = md_path.with_suffix(".pdf")
-    HTML(string=html).write_pdf(out)
+    HTML(string=html, base_url=str(md_path.parent.resolve()) + "/").write_pdf(out)
     print(f"{out} ({out.stat().st_size} bayt)")
 
 
