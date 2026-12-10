@@ -1,6 +1,6 @@
 # Progress
 
-Navbatdagi yo'nalish: 2 (Deep Learning)
+Navbatdagi yo'nalish: 3 (Amaliy loyiha yoki matematik asos)
 
 > 2026-12-10 dan boshlab repo Machine Learning va Deep Learning'ga bag'ishlanadi.
 > Yo'nalishlar: 1 — Klassik ML, 2 — Deep Learning, 3 — Amaliy loyiha / matematik asos.
@@ -10,3 +10,4 @@ Navbatdagi yo'nalish: 2 (Deep Learning)
 | 2026-12-09 | 1 (Algoritm va MT) | Stack kalkulyator (Shunting-yard) | [days/2026-12-09-stack-kalkulyator](days/2026-12-09-stack-kalkulyator) |
 | 2026-12-09 | 2 (Kichik amaliy loyiha) | Todo CLI (argparse + JSON) | [days/2026-12-09-todo-cli](days/2026-12-09-todo-cli) |
 | 2026-12-09 | 1 (Klassik ML) | Chiziqli regressiya (normal tenglama, GD, Ridge) | [days/2026-12-09-chiziqli-regressiya](days/2026-12-09-chiziqli-regressiya) |
+| 2026-12-10 | 2 (Deep Learning) | MLP va backpropagation (NumPy'da noldan, autograd bilan tekshirilgan) | [days/2026-12-10-mlp-backprop](days/2026-12-10-mlp-backprop) |

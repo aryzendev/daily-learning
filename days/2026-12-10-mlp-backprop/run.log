@@ -1,0 +1,4 @@
+NumPy MLP: test aniqligi=0.9667, yo'qotish=0.0154, 0.2s
+PyTorch MLP: test aniqligi=0.9711, yo'qotish=0.0194
+sklearn MLPClassifier: test aniqligi=0.9689
+Maks. gradient farqi (NumPy vs autograd): ['2.43e-17', '5.46e-17']
