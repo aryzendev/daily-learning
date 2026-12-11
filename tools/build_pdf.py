@@ -23,6 +23,7 @@ table { border-collapse: collapse; margin: 0.8em 0; }
 th, td { border: 1px solid #bbb; padding: 4px 8px; }
 th { background: #eef1f4; }
 .cover { text-align: center; margin-top: 6cm; page-break-after: always; }
+img { max-width: 100%; height: auto; }
 .cover h1 { border: none; font-size: 28pt; }
 """
 

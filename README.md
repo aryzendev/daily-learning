@@ -22,3 +22,4 @@ days/YYYY-MM-DD-<mavzu>/
 | 2026-12-09 | Kichik amaliy loyiha | [Todo CLI (argparse + JSON)](days/2026-12-09-todo-cli) |
 | 2026-12-09 | Klassik ML | [Chiziqli regressiya (normal tenglama, GD, Ridge)](days/2026-12-09-chiziqli-regressiya) |
 | 2026-12-10 | Deep Learning | [MLP va backpropagation noldan](days/2026-12-10-mlp-backprop) |
+| 2026-12-11 | Matematik asos | [Bias-variance dekompozitsiyasi](days/2026-12-11-bias-variance) |
