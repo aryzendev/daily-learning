@@ -23,3 +23,4 @@ days/YYYY-MM-DD-<mavzu>/
 | 2026-12-09 | Klassik ML | [Chiziqli regressiya (normal tenglama, GD, Ridge)](days/2026-12-09-chiziqli-regressiya) |
 | 2026-12-10 | Deep Learning | [MLP va backpropagation noldan](days/2026-12-10-mlp-backprop) |
 | 2026-12-11 | Matematik asos | [Bias-variance dekompozitsiyasi](days/2026-12-11-bias-variance) |
+| 2026-12-12 | Klassik ML | [Logistik regressiya va klassifikatsiya metrikalari](days/2026-12-12-logistik-regressiya-metrikalar) |

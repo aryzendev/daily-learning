@@ -1,6 +1,6 @@
 # Progress
 
-Navbatdagi yo'nalish: 1 (Klassik ML)
+Navbatdagi yo'nalish: 2 (Deep Learning)
 
 > 2026-12-10 dan boshlab repo Machine Learning va Deep Learning'ga bag'ishlanadi.
 > Yo'nalishlar: 1 — Klassik ML, 2 — Deep Learning, 3 — Amaliy loyiha / matematik asos.
@@ -12,3 +12,4 @@ Navbatdagi yo'nalish: 1 (Klassik ML)
 | 2026-12-09 | 1 (Klassik ML) | Chiziqli regressiya (normal tenglama, GD, Ridge) | [days/2026-12-09-chiziqli-regressiya](days/2026-12-09-chiziqli-regressiya) |
 | 2026-12-10 | 2 (Deep Learning) | MLP va backpropagation (NumPy'da noldan, autograd bilan tekshirilgan) | [days/2026-12-10-mlp-backprop](days/2026-12-10-mlp-backprop) |
 | 2026-12-11 | 3 (Matematik asos) | Bias-variance dekompozitsiyasi (polinom + Ridge, tajribada tasdiqlangan) | [days/2026-12-11-bias-variance](days/2026-12-11-bias-variance) |
+| 2026-12-12 | 1 (Klassik ML) | Logistik regressiya va metrikalar (GD + Nyuton noldan, precision/recall/F1/ROC-AUC, sklearn bilan solishtirilgan) | [days/2026-12-12-logistik-regressiya-metrikalar](days/2026-12-12-logistik-regressiya-metrikalar) |
