@@ -1,0 +1,8 @@
+Vodiy: oxirgi f qiymati {'SGD': 0.04838, 'Momentum': 0.0, 'Nesterov': 0.0, 'RMSProp': 0.00044, 'Adam': 0.0}
+SGD (lr=0.1)           loss=0.0381 test_acc=0.9644 (0.0s)
+Momentum (lr=0.05)     loss=0.0049 test_acc=0.9622 (0.0s)
+Nesterov (lr=0.05)     loss=0.0048 test_acc=0.9644 (0.0s)
+RMSProp (lr=0.003)     loss=0.0030 test_acc=0.9689 (0.1s)
+Adam (lr=0.003)        loss=0.0152 test_acc=0.9689 (0.1s)
+LR sezgirlik: {'SGD': [0.147, 0.18, 0.273, 0.524, 0.802, 0.922, 0.951, 0.962], 'Adam': [0.369, 0.731, 0.927, 0.967, 0.969, 0.969, 0.936, 0.956]}
+Jami vaqt: 1.3s
