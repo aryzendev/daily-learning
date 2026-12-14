@@ -1,0 +1,27 @@
+Xom: (3040, 6), tozalangan: (2988, 6), churn ulushi: 0.338
+Yetishmayotgan qiymatlar:
+ tenure             150
+contract            94
+monthly_charges    242
+support_calls      115
+CV ROC-AUC Dummy        : 0.5000 ± 0.0000
+CV ROC-AUC LogReg       : 0.8174 ± 0.0118
+CV ROC-AUC RandomForest : 0.7881 ± 0.0110
+CV ROC-AUC GradBoost    : 0.7977 ± 0.0141
+Tanlangan model: LogReg
+Validatsiyada tanlangan chegara: 0.57
+TEST roc_auc: 0.8187
+TEST pr_auc: 0.6751
+TEST precision: 0.6034
+TEST recall: 0.6931
+TEST f1: 0.6452
+TEST f1_at_05: 0.6667
+Leakage'li (noto'g'ri) test ROC-AUC: 0.8198  vs  to'g'ri: 0.8187
+/usr/local/lib/python3.13/site-packages/sklearn/calibration.py:1454: FutureWarning: The default value of `strategy` will change from 'uniform' to 'quantile' in 1.12
+  warnings.warn(
+  muhimlik tenure: 0.1205
+  muhimlik contract: 0.1161
+  muhimlik support_calls: 0.0590
+  muhimlik internet: 0.0474
+  muhimlik monthly_charges: -0.0000
+Jami vaqt: 3.6s
