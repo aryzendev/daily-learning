@@ -26,3 +26,4 @@ days/YYYY-MM-DD-<mavzu>/
 | 2026-12-12 | Klassik ML | [Logistik regressiya va klassifikatsiya metrikalari](days/2026-12-12-logistik-regressiya-metrikalar) |
 | 2026-12-13 | Deep Learning | [Optimizatorlar: SGD, Momentum, RMSProp, Adam](days/2026-12-13-optimizatorlar) |
 | 2026-12-14 | Amaliy loyiha | [Churn loyihasi: end-to-end Pipeline](days/2026-12-14-churn-loyihasi) |
+| 2026-12-15 | Klassik ML | [Qaror daraxti va Random Forest noldan](days/2026-12-15-qaror-daraxti-random-forest) |

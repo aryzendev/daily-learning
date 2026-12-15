@@ -1,0 +1,34 @@
+{
+  "moons_best_depth": 2,
+  "moons_depth_none_train": 1.0,
+  "moons_depth_none_test": 0.875,
+  "moons_best_test": 0.9166666666666666,
+  "moons_rf_time_s": 0.2705409526824951,
+  "moons_rf_test": 0.8916666666666667,
+  "moons_rf_oob": 0.8785714285714286,
+  "oob_curve": {
+    "1": 0.8653846153846154,
+    "3": 0.8706467661691543,
+    "5": 0.8765432098765432,
+    "10": 0.8727272727272727,
+    "20": 0.8892857142857142,
+    "40": 0.9035714285714286,
+    "80": 0.8785714285714286
+  },
+  "bc_tree_mine": 0.9298245614035088,
+  "bc_tree_sk": 0.9239766081871345,
+  "bc_tree_agree": 0.9941520467836257,
+  "bc_rf_mine_time_s": 0.3719005584716797,
+  "bc_rf_mine": 0.9298245614035088,
+  "bc_rf_sk": 0.935672514619883,
+  "bc_rf_mine_oob": 0.964824120603015,
+  "bc_rf_sk_oob_refit": 0.957286432160804,
+  "top_features": [
+    "worst perimeter",
+    "worst concave points",
+    "worst area",
+    "mean concave points",
+    "mean perimeter"
+  ],
+  "importance_corr": 0.9351320495152756
+}
