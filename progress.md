@@ -1,6 +1,6 @@
 # Progress
 
-Navbatdagi yo'nalish: 2 (Deep Learning)
+Navbatdagi yo'nalish: 3 (Amaliy loyiha yoki matematik asos)
 
 > 2026-12-10 dan boshlab repo Machine Learning va Deep Learning'ga bag'ishlanadi.
 > Yo'nalishlar: 1 — Klassik ML, 2 — Deep Learning, 3 — Amaliy loyiha / matematik asos.
@@ -16,3 +16,4 @@ Navbatdagi yo'nalish: 2 (Deep Learning)
 | 2026-12-13 | 2 (Deep Learning) | Optimizatorlar: SGD, Momentum, Nesterov, RMSProp, Adam (NumPy'da noldan, torch.optim bilan 1e-6 aniqlikda mos) | [days/2026-12-13-optimizatorlar](days/2026-12-13-optimizatorlar) |
 | 2026-12-14 | 3 (Amaliy loyiha) | Churn loyihasi: iflos ma'lumot → Pipeline → CV → test (LogReg CV AUC 0.817, test AUC 0.819) | [days/2026-12-14-churn-loyihasi](days/2026-12-14-churn-loyihasi) |
 | 2026-12-15 | 1 (Klassik ML) | Qaror daraxti va Random Forest (Gini, bootstrap, OOB noldan; sklearn bilan 99.4% mos) | [days/2026-12-15-qaror-daraxti-random-forest](days/2026-12-15-qaror-daraxti-random-forest) |
+| 2026-12-16 | 2 (Deep Learning) | Dropout va Batch Normalization (NumPy'da noldan; BN torch bilan 1e-10 mos, BN lr=0.3 da barqaror, oddiy tarmoq buziladi) | [days/2026-12-16-dropout-batchnorm](days/2026-12-16-dropout-batchnorm) |
