@@ -1,0 +1,11 @@
+Tanga: MLE=0.750, MAP=0.583
+Ridge(MAP) vs sklearn Ridge: maks farq = 2.22e-15
+||w_MLE||=4.029, ||w_MAP(tau2=0.5)||=3.131
+Lasso(ISTA) vs sklearn: maks farq = 2.66e-15; nol koeffitsientlar: 5/8
+n=  15: MLE acc=0.709  MAP acc=0.723
+n=  20: MLE acc=0.722  MAP acc=0.734
+n=  30: MLE acc=0.732  MAP acc=0.750
+n=  50: MLE acc=0.778  MAP acc=0.791
+n= 100: MLE acc=0.812  MAP acc=0.813
+n= 200: MLE acc=0.823  MAP acc=0.822
+LogReg MAP vs sklearn: maks farq = 3.21e-08

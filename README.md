@@ -28,3 +28,4 @@ days/YYYY-MM-DD-<mavzu>/
 | 2026-12-14 | Amaliy loyiha | [Churn loyihasi: end-to-end Pipeline](days/2026-12-14-churn-loyihasi) |
 | 2026-12-15 | Klassik ML | [Qaror daraxti va Random Forest noldan](days/2026-12-15-qaror-daraxti-random-forest) |
 | 2026-12-16 | Deep Learning | [Dropout va Batch Normalization noldan](days/2026-12-16-dropout-batchnorm) |
+| 2026-12-17 | Matematik asos | [MLE va MAP: yo'qotish funksiyalarining ehtimoliy kelib chiqishi](days/2026-12-17-mle-map) |
