@@ -1,0 +1,11 @@
+inertia: noldan=986.298 sklearn=986.298
+ARI(noldan, sklearn)=1.0000  ARI(noldan, haqiqiy)=1.0000
+silhouette: noldan=0.8301 sklearn=0.8301
+random    n_init=1: o'rtacha inertia=4076.1, eng yomoni=27333.2
+kmeans++  n_init=1: o'rtacha inertia=1226.1, eng yomoni=5057.8
+  random: yaxshi yechim (<1.01*min) ulushi = 0.51
+  kmeans++: yaxshi yechim (<1.01*min) ulushi = 0.94
+k bo'yicha silhouette: {2: 0.593, 3: 0.771, 4: 0.83, 5: 0.707, 6: 0.719, 7: 0.6, 8: 0.61, 9: 0.501}
+eng yaxshi k (silhouette): 4
+oy shakli: ARI=0.274 (1 = mukammal)
+jami vaqt: 1.5 s

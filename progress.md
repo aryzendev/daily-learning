@@ -1,6 +1,6 @@
 # Progress
 
-Navbatdagi yo'nalish: 1 (Klassik ML)
+Navbatdagi yo'nalish: 2 (Deep Learning)
 
 > 2026-12-10 dan boshlab repo Machine Learning va Deep Learning'ga bag'ishlanadi.
 > Yo'nalishlar: 1 — Klassik ML, 2 — Deep Learning, 3 — Amaliy loyiha / matematik asos.
@@ -18,3 +18,4 @@ Navbatdagi yo'nalish: 1 (Klassik ML)
 | 2026-12-15 | 1 (Klassik ML) | Qaror daraxti va Random Forest (Gini, bootstrap, OOB noldan; sklearn bilan 99.4% mos) | [days/2026-12-15-qaror-daraxti-random-forest](days/2026-12-15-qaror-daraxti-random-forest) |
 | 2026-12-16 | 2 (Deep Learning) | Dropout va Batch Normalization (NumPy'da noldan; BN torch bilan 1e-10 mos, BN lr=0.3 da barqaror, oddiy tarmoq buziladi) | [days/2026-12-16-dropout-batchnorm](days/2026-12-16-dropout-batchnorm) |
 | 2026-12-17 | 3 (Matematik asos) | MLE va MAP: MSE, kross-entropiya, Ridge, Lasso ehtimoliy modeldan (NumPy'da noldan; sklearn bilan 1e-8 dan yaxshi mos) | [days/2026-12-17-mle-map](days/2026-12-17-mle-map) |
+| 2026-12-18 | 1 (Klassik ML) | k-means: Lloyd, k-means++, silhouette (NumPy'da noldan; sklearn bilan inertia 986.298 bir xil, k-means++ yaxshi yechim ulushi 0.94 vs 0.51) | [days/2026-12-18-kmeans](days/2026-12-18-kmeans) |
