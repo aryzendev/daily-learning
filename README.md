@@ -30,3 +30,4 @@ days/YYYY-MM-DD-<mavzu>/
 | 2026-12-16 | Deep Learning | [Dropout va Batch Normalization noldan](days/2026-12-16-dropout-batchnorm) |
 | 2026-12-17 | Matematik asos | [MLE va MAP: yo'qotish funksiyalarining ehtimoliy kelib chiqishi](days/2026-12-17-mle-map) |
 | 2026-12-18 | Klassik ML | [k-means klasterlash: Lloyd, k-means++, silhouette noldan](days/2026-12-18-kmeans) |
+| 2026-12-19 | Deep Learning | [CNN: konvolyutsiya va max-pooling noldan](days/2026-12-19-cnn-konvolyutsiya) |

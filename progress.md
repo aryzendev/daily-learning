@@ -1,6 +1,6 @@
 # Progress
 
-Navbatdagi yo'nalish: 2 (Deep Learning)
+Navbatdagi yo'nalish: 3 (Amaliy loyiha / matematik asos)
 
 > 2026-12-10 dan boshlab repo Machine Learning va Deep Learning'ga bag'ishlanadi.
 > Yo'nalishlar: 1 — Klassik ML, 2 — Deep Learning, 3 — Amaliy loyiha / matematik asos.
@@ -19,3 +19,4 @@ Navbatdagi yo'nalish: 2 (Deep Learning)
 | 2026-12-16 | 2 (Deep Learning) | Dropout va Batch Normalization (NumPy'da noldan; BN torch bilan 1e-10 mos, BN lr=0.3 da barqaror, oddiy tarmoq buziladi) | [days/2026-12-16-dropout-batchnorm](days/2026-12-16-dropout-batchnorm) |
 | 2026-12-17 | 3 (Matematik asos) | MLE va MAP: MSE, kross-entropiya, Ridge, Lasso ehtimoliy modeldan (NumPy'da noldan; sklearn bilan 1e-8 dan yaxshi mos) | [days/2026-12-17-mle-map](days/2026-12-17-mle-map) |
 | 2026-12-18 | 1 (Klassik ML) | k-means: Lloyd, k-means++, silhouette (NumPy'da noldan; sklearn bilan inertia 986.298 bir xil, k-means++ yaxshi yechim ulushi 0.94 vs 0.51) | [days/2026-12-18-kmeans](days/2026-12-18-kmeans) |
+| 2026-12-19 | 2 (Deep Learning) | CNN: Conv2d, MaxPool2d, backprop (NumPy'da noldan; torch autograd bilan 1e-9 mos, test aniqligi CNN 97.0% (1898 param) vs MLP 98.7% (7510 param)) | [days/2026-12-19-cnn-konvolyutsiya](days/2026-12-19-cnn-konvolyutsiya) |
