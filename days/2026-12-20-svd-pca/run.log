@@ -1,0 +1,22 @@
+Ma'lumot: (1797, 64)
+SVD qayta tiklash xatosi: 2.931835405621689e-11
+Singulyar qiymatlar farqi (max): 1.7833734489158815e-11
+Power iteration top-5 S: [2193.119  566.997  542.005  504.152  425.593] | numpy: [2193.119  566.997  542.005  504.152  425.593]
+rank  1: Frobenius xato  1448.185 | nazariy  1448.185
+rank  2: Frobenius xato  1332.574 | nazariy  1332.574
+rank  5: Frobenius xato  1023.077 | nazariy  1023.077
+rank 10: Frobenius xato   760.118 | nazariy   760.118
+rank 20: Frobenius xato   478.255 | nazariy   478.255
+rank 30: Frobenius xato   297.381 | nazariy   297.381
+rank 40: Frobenius xato   159.659 | nazariy   159.659
+rank 50: Frobenius xato    31.280 | nazariy    31.280
+PCA dispersiya nisbati: [0.1489 0.1362] | sklearn: [0.1489 0.1362]
+Komponentlar farqi (max): 3.011479954295737e-15
+Asl 64 o'lcham: test aniqligi 0.9611
+PCA k= 2: test aniqligi 0.5852
+PCA k= 5: test aniqligi 0.8500
+PCA k=10: test aniqligi 0.9389
+PCA k=20: test aniqligi 0.9481
+PCA k=30: test aniqligi 0.9593
+95% dispersiya uchun komponentlar: 29
+Jami vaqt: 2.4s
