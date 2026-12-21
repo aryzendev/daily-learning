@@ -1,0 +1,12 @@
+REG  RMSE noldan=1.5627 sklearn=1.5642 | |farq| o'rtacha=0.01630 corr=0.99993 | vaqt=0.2s
+REG  train MSE: 26.70 -> 0.48
+LR   lr=1.0: min test RMSE=2.426 (bosqich 13), oxirgi=2.596
+LR   lr=0.3: min test RMSE=1.549 (bosqich 55), oxirgi=1.566
+LR   lr=0.1: min test RMSE=1.530 (bosqich 200), oxirgi=1.530
+LR   lr=0.03: min test RMSE=1.646 (bosqich 200), oxirgi=1.646
+DEPTH d=1: min test RMSE=1.843, oxirgi=1.843
+DEPTH d=2: min test RMSE=1.656, oxirgi=1.665
+DEPTH d=3: min test RMSE=1.542, oxirgi=1.542
+DEPTH d=5: min test RMSE=1.685, oxirgi=1.685
+CLS  acc noldan=0.9357 sklearn=0.9474 | AUC noldan=0.9861 sklearn=0.9863
+CLS  |p farq| o'rtacha=0.00324, bashorat mosligi=0.9883, loss 0.660->0.0009, vaqt=0.5s
