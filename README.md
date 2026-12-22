@@ -33,3 +33,4 @@ days/YYYY-MM-DD-<mavzu>/
 | 2026-12-19 | Deep Learning | [CNN: konvolyutsiya va max-pooling noldan](days/2026-12-19-cnn-konvolyutsiya) |
 | 2026-12-20 | Matematik asos | [SVD va PCA: chiziqli algebra asosi noldan](days/2026-12-20-svd-pca) |
 | 2026-12-21 | Klassik ML | [Gradient boosting noldan: MSE va log-loss](days/2026-12-21-gradient-boosting) |
+| 2026-12-22 | Deep Learning | [Attention: scaled dot-product va multi-head self-attention noldan](days/2026-12-22-attention) |

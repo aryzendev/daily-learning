@@ -1,0 +1,5 @@
+score std: [ 2.    4.03  8.01 15.87] maxA raw: [0.524 0.75  0.873 0.937] scaled: [0.342 0.358 0.356 0.359]
+Attention: yakuniy loss 0.0000, test aniqligi 1.0000
+Bag-of-embeddings: yakuniy loss 1.3394, test aniqligi 0.3528
+diqqat argmax to'g'ri pozitsiyada: 1.0
+jami vaqt 15.9s
