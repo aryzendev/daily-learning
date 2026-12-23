@@ -1,0 +1,30 @@
+{
+ "H_bernoulli_0.3_bit": 0.8812908992306927,
+ "CE_min_q_eq_p": 0.3007917293233083,
+ "forward_KL_fit(m,s)": [
+  0.0,
+  3.0999999999999996
+ ],
+ "reverse_KL_fit(m,s)": [
+  -3.0,
+  0.8
+ ],
+ "naive_finite_scales": [
+  1,
+  10,
+  50,
+  100
+ ],
+ "stable_all_finite": true,
+ "MI_max_nat": 0.3202845488956193,
+ "MI_min_nat": 0.0,
+ "H_label_nat": 2.302479220967876,
+ "top3_pixels": [
+  42,
+  26,
+  34
+ ],
+ "CE_boshi": 0.6931471805579454,
+ "CE_oxiri": 0.2068426608747754,
+ "CE_boshi_ln2": 0.6931471805599453
+}
