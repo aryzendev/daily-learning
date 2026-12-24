@@ -1,0 +1,19 @@
+[GaussNB cancer] mening: 0.9240  sklearn: 0.9240
+  max|proba farqi| = 2.00e-15
+[digits] Multinomial mening 0.8963 sklearn 0.8963
+[digits] Bernoulli   mening 0.8611 sklearn 0.8611
+[digits] Gauss       mening 0.8481
+  alpha=1e-10: 0.8944
+  alpha=0.001: 0.8944
+  alpha=0.01: 0.8944
+  alpha=0.1: 0.8944
+  alpha=0.5: 0.8963
+  alpha=1: 0.8963
+  alpha=2: 0.8981
+  alpha=5: 0.8981
+  alpha=10: 0.9000
+  alpha=50: 0.8981
+[mini-korpus] 'bepul uchrashuv yutuq' P(spam)=0.855
+[mini-korpus] alpha=0: -inf log-ehtimollar soni = 15, test hujjat ballari = [[nan nan]]  (0·(-inf) = nan)
+[underflow] prod(p)=0.0 (nol!), sum(log p)=-2763.1
+grafiklar saqlandi
