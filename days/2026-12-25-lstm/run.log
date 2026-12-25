@@ -1,0 +1,17 @@
+gradient oqimi RNN: t=0 da / t=T-1 da = 7.35e-10
+gradient oqimi LSTM (forget bias=1): t=0 da / t=T-1 da = 2.09e-04
+gradient oqimi LSTM (forget bias=3): t=0 da / t=T-1 da = 3.22e-01
+T=10 RNN  val aniqlik (seedlar) = [np.float64(1.0), np.float64(1.0)]  [3s]
+T=10 LSTM val aniqlik (seedlar) = [np.float64(1.0), np.float64(1.0)]  [15s]
+T=25 RNN  val aniqlik (seedlar) = [np.float64(0.235), np.float64(1.0)]  [21s]
+T=25 LSTM val aniqlik (seedlar) = [np.float64(1.0), np.float64(1.0)]  [52s]
+T=40 RNN  val aniqlik (seedlar) = [np.float64(0.995), np.float64(0.25)]  [61s]
+T=40 LSTM val aniqlik (seedlar) = [np.float64(1.0), np.float64(1.0)]  [112s]
+forget bias=0.0: T=25 val aniqlik = 0.261  [125s]
+forget bias=1.0: T=25 val aniqlik = 0.245  [140s]
+forget bias=3.0: T=25 val aniqlik = 1.000  [154s]
+jami vaqt: 154s
+
+real	2m35.607s
+user	9m2.166s
+sys	0m15.861s

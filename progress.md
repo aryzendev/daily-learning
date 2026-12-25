@@ -1,6 +1,6 @@
 # Progress
 
-Navbatdagi yo'nalish: 2 (Deep Learning)
+Navbatdagi yo'nalish: 3 (Amaliy loyiha / matematik asos)
 
 > 2026-12-10 dan boshlab repo Machine Learning va Deep Learning'ga bag'ishlanadi.
 > Yo'nalishlar: 1 — Klassik ML, 2 — Deep Learning, 3 — Amaliy loyiha / matematik asos.
@@ -25,3 +25,4 @@ Navbatdagi yo'nalish: 2 (Deep Learning)
 | 2026-12-22 | 2 (Deep Learning) | Attention: scaled dot-product va multi-head self-attention NumPy'da noldan (forward+backward torch autograd bilan 1e-9 mos); eslab qolish vazifasida attention 100% vs bag baseline 35.3% | [days/2026-12-22-attention](days/2026-12-22-attention) |
 | 2026-12-23 | 3 (Matematik asos) | Axborot nazariyasi: entropiya, kross-entropiya, KL, o'zaro axborot, barqaror log-softmax (NumPy'da noldan; scipy/sklearn bilan 1e-10 dan yaxshi mos; iris daraxt ildizi bilan bir xil axborot yutug'i) | [days/2026-12-23-axborot-nazariyasi](days/2026-12-23-axborot-nazariyasi) |
 | 2026-12-24 | 1 (Klassik ML) | Naive Bayes: Gauss, Multinomial, Bernoulli NumPy'da noldan; sklearn bilan aniqlik bir xil (cancer 0.924, digits 0.896/0.861), ehtimol farqi 2e-15 | [days/2026-12-24-naive-bayes](days/2026-12-24-naive-bayes) |
+| 2026-12-25 | 2 (Deep Learning) | RNN va LSTM: BPTT NumPy'da noldan (torch bilan 1e-9 mos); xotira vazifasida LSTM 6/6 seed o'rgandi, RNN 4/6; forget bias=3 hal qiluvchi (T=25: 1.00 vs 0.245 bias=1 da) | [days/2026-12-25-lstm](days/2026-12-25-lstm) |

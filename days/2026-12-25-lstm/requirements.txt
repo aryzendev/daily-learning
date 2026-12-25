@@ -1,0 +1,8 @@
+numpy
+matplotlib
+torch
+pytest
+markdown
+weasyprint
+pygments
+scikit-learn
