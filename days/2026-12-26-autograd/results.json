@@ -1,0 +1,27 @@
+{
+ "op_grad_xato_torch": {
+  "add/mul": 0.0,
+  "sub/div": 1.1102230246251565e-16,
+  "pow": 0.0,
+  "exp": 0.0,
+  "log": 0.0,
+  "tanh": 1.1102230246251565e-16,
+  "sigmoid": 0.0,
+  "relu": 0.0,
+  "sum(axis)": 0.0,
+  "mean": 0.0,
+  "logsumexp": 5.551115123125783e-17,
+  "matmul": 0.0,
+  "broadcast": 0.0
+ },
+ "fd_eng_yaxshi_eps": 1e-06,
+ "fd_eng_kichik_xato": 5.2641557779509185e-11,
+ "train_sekund": 0.37,
+ "loss_boshi": 0.7511769400847331,
+ "loss_oxiri_autograd": 0.08131914630786348,
+ "loss_oxiri_torch": 0.08131914630786348,
+ "loss_egri_maks_farq": 2.220446049250313e-16,
+ "param_maks_farq": 6.661338147750939e-16,
+ "acc_train": 0.9809523809523809,
+ "acc_test": 0.95
+}
