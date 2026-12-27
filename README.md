@@ -38,3 +38,4 @@ days/YYYY-MM-DD-<mavzu>/
 | 2026-12-24 | Klassik ML | [Naive Bayes noldan: Gauss, Multinomial, Bernoulli](days/2026-12-24-naive-bayes) |
 | 2026-12-25 | Deep Learning | [RNN va LSTM: BPTT va uzoq xotira noldan](days/2026-12-25-lstm) |
 | 2026-12-26 | Matematik asos | [Autograd noldan: zanjir qoidasi va teskari rejimli differensiallash](days/2026-12-26-autograd) |
+| 2026-12-27 | Klassik ML | [SVM noldan: dual masala, SMO va yadro hiylasi](days/2026-12-27-svm) |
