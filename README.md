@@ -40,3 +40,4 @@ days/YYYY-MM-DD-<mavzu>/
 | 2026-12-26 | Matematik asos | [Autograd noldan: zanjir qoidasi va teskari rejimli differensiallash](days/2026-12-26-autograd) |
 | 2026-12-27 | Klassik ML | [SVM noldan: dual masala, SMO va yadro hiylasi](days/2026-12-27-svm) |
 | 2026-12-28 | Deep Learning | [VAE: ELBO, reparametrizatsiya va KL](days/2026-12-28-vae) |
+| 2026-12-29 | Matematik asos | [Bayes regressiyasi va MCMC (Metropolis-Hastings) noldan](days/2026-12-29-bayes-mcmc) |
