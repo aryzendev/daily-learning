@@ -1,0 +1,8 @@
+[1] Lasso alpha=0.15: max|w_noldan - w_sklearn| = 3.78e-10, nolmas koef: 25 vs 25, vaqt 0.024s
+[2] alpha_max=3.224; alpha_min=0.1081 (nolmas 28), alpha_1SE=0.2182 (nolmas 15)
+[3] test MSE: {'OLS': 8.658, 'Lasso alpha_min': 4.823, 'Lasso 1-SE': 3.843} | shovqun dispersiyasi = 4.0
+    min: to'g'ri topilgan 6/6, ortiqcha (soxta) 22
+    1SE: to'g'ri topilgan 6/6, ortiqcha (soxta) 9
+[4] l1_ratio=1.0: guruh koeflari [0.   1.71 0.   2.87 0.44]; sklearn bilan farq 1.4e-06
+[4] l1_ratio=0.5: guruh koeflari [1.   1.01 0.99 1.03 1.  ]; sklearn bilan farq 5.6e-10
+[5] diabetes test MSE: OLS 3097.1, Lasso min 3121.9 (8/10), Lasso 1SE 3157.5 (6/10)
