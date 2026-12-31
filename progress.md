@@ -1,6 +1,6 @@
 # Progress
 
-Navbatdagi yo'nalish: 2 (Deep Learning)
+Navbatdagi yo'nalish: 3 (Amaliy loyiha / matematik asos)
 
 > 2026-12-10 dan boshlab repo Machine Learning va Deep Learning'ga bag'ishlanadi.
 > Yo'nalishlar: 1 — Klassik ML, 2 — Deep Learning, 3 — Amaliy loyiha / matematik asos.
@@ -31,3 +31,4 @@ Navbatdagi yo'nalish: 2 (Deep Learning)
 | 2026-12-28 | 2 (Deep Learning) | VAE: ELBO, reparametrizatsiya, KL (PyTorch; KL yopiq formulasi torch.distributions bilan 1e-12 mos; 2D latent: test MSE AE 0.0357 vs VAE 0.0385; β=4 da posterior kollaps, β=0.1–1 da 9–10 sinf qoplanadi) | [days/2026-12-28-vae](days/2026-12-28-vae) |
 | 2026-12-29 | 3 (Matematik asos) | Bayes regressiyasi va MCMC: yopiq posterior + Metropolis-Hastings NumPy'da noldan; posterior o'rtacha Ridge bilan 5e-13 mos, MCMC R-hat ≤ 1.002, ESS izotrop 20 vs adaptiv 861, 95% oraliq qamrovi 0.940, evidence daraja 3 ni tanladi | [days/2026-12-29-bayes-mcmc](days/2026-12-29-bayes-mcmc) |
 | 2026-12-30 | 1 (Klassik ML) | Lasso, Elastic Net va K-fold kross-validatsiya: koordinata tushishi NumPy'da noldan; sklearn bilan koeffitsient farqi 4e-10, test MSE OLS 8.66 vs Lasso 1-SE 3.84 (ideal ≈4), Elastic Net korrelyatsiyali guruhni teng taqsimlaydi; diabetes'da Lasso OLS'dan yaxshi emas (halol natija) | [days/2026-12-30-lasso-kross-validatsiya](days/2026-12-30-lasso-kross-validatsiya) |
+| 2026-12-31 | 2 (Deep Learning) | Kichik Transformer: sababiy self-attention, MHA, pre-LN blok, pozitsion kodlash (PyTorch; attention torch SDPA/nn.MultiheadAttention bilan 1e-10 dan yaxshi mos; teskari aylantirish: sinusli 0.997, o'rganiladigan 1.000, pozitsiyasiz 0.005 exact; uzunlikka generalizatsiya yo'q) | [days/2026-12-31-mini-transformer](days/2026-12-31-mini-transformer) |

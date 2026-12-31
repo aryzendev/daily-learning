@@ -1,0 +1,12 @@
+sin seed=0: exact=0.995 token=0.999  t=16s
+sin seed=1: exact=0.997 token=0.999  t=29s
+sin seed=2: exact=0.999 token=1.000  t=42s
+learned seed=0: exact=1.000 token=1.000  t=55s
+learned seed=1: exact=1.000 token=1.000  t=68s
+learned seed=2: exact=1.000 token=1.000  t=81s
+none seed=0: exact=0.005 token=0.322  t=93s
+none seed=1: exact=0.002 token=0.326  t=106s
+none seed=2: exact=0.007 token=0.336  t=118s
+generalizatsiya: {'sin': {'4': {'exact': 0.0, 'token': 0.22100000083446503}, '6': {'exact': 0.0, 'token': 0.24691666662693024}, '8': {'exact': 0.9950000047683716, 'token': 0.9990624785423279}}, 'learned': {'4': {'exact': 0.009999999776482582, 'token': 0.4790000021457672}, '6': {'exact': 0.0, 'token': 0.2631666660308838}, '8': {'exact': 1.0, 'token': 1.0}}}
+antidiagonal e'tibor (qatlam1, qatlam2): [np.float64(0.12137241661548615), np.float64(0.6371093466877937)]
+jami 120.63950324058533
