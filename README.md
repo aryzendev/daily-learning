@@ -43,3 +43,4 @@ days/YYYY-MM-DD-<mavzu>/
 | 2026-12-29 | Matematik asos | [Bayes regressiyasi va MCMC (Metropolis-Hastings) noldan](days/2026-12-29-bayes-mcmc) |
 | 2026-12-30 | Klassik ML | [Lasso, Elastic Net va kross-validatsiya noldan](days/2026-12-30-lasso-kross-validatsiya) |
 | 2026-12-31 | Deep Learning | [Kichik Transformer: sababiy attention, pozitsion kodlash, teskari aylantirish](days/2026-12-31-mini-transformer) |
+| 2027-01-01 | Amaliy loyiha | [Nomutanosib sinflar: firibgarlikni aniqlash (PR/AP, SMOTE, chegara, kalibratsiya)](days/2027-01-01-nomutanosib-sinflar) |

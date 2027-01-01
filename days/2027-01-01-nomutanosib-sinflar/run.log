@@ -1,0 +1,12 @@
+n=60000, firibgarlik ulushi=0.0123, soni=737
+LogReg               AUC=0.8984 AP=0.3035 P/R@0.5=0.72/0.09 cost@0.5=6705 thr*=0.029 cost*=3274 brier=0.0100
+LogReg balanced      AUC=0.8975 AP=0.2993 P/R@0.5=0.06/0.78 cost@0.5=3551 thr*=0.714 cost*=3238 brier=0.1132
+LogReg oversample    AUC=0.8976 AP=0.2982 P/R@0.5=0.06/0.78 cost@0.5=3546 thr*=0.717 cost*=3227 brier=0.1133
+LogReg SMOTE         AUC=0.8973 AP=0.2933 P/R@0.5=0.06/0.78 cost@0.5=3482 thr*=0.677 cost*=3391 brier=0.1094
+HistGB               AUC=0.8794 AP=0.1964 P/R@0.5=0.55/0.12 cost@0.5=6465 thr*=0.024 cost*=3846 brier=0.0109
+HistGB balanced      AUC=0.8869 AP=0.1941 P/R@0.5=0.06/0.73 cost@0.5=3560 thr*=0.672 cost*=3355 brier=0.0919
+Modelsiz xarajat: 7350.0
+metrika farqlari: 0.0 0.0
+CV AP: noto'g'ri (sizish) 0.312 vs to'g'ri 0.198
+o'rtacha bashorat: 0.011516748046136817 0.2346712901902491 haqiqiy: 0.01225
+tugadi: 4.8 s
