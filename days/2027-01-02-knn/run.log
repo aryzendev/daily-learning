@@ -1,0 +1,25 @@
+[wine] eng yaxshi k=6 CV(shkalali)=0.968 CV(shkalasiz, eng yaxshi)=0.750
+[wine] test: noldan=0.963 sklearn=0.963 shkalasiz=0.648
+[moons] k=1 train=1.000 test=0.892
+[moons] k=15 train=0.922 test=0.900
+[moons] k=100 train=0.783 test=0.833
+[la'nat] d=  2 CV acc=0.933 nisbiy kontrast=52.74
+[la'nat] d=  5 CV acc=0.877 nisbiy kontrast=5.60
+[la'nat] d= 10 CV acc=0.860 nisbiy kontrast=2.22
+[la'nat] d= 20 CV acc=0.788 nisbiy kontrast=1.27
+[la'nat] d= 50 CV acc=0.685 nisbiy kontrast=0.62
+[la'nat] d=100 CV acc=0.663 nisbiy kontrast=0.39
+[la'nat] d=200 CV acc=0.622 nisbiy kontrast=0.26
+[kd] d= 2 ko'rilgan ulush=0.007 vaqt=0.00s
+[kd] d= 3 ko'rilgan ulush=0.018 vaqt=0.00s
+[kd] d= 5 ko'rilgan ulush=0.082 vaqt=0.02s
+[kd] d= 8 ko'rilgan ulush=0.479 vaqt=0.08s
+[kd] d=12 ko'rilgan ulush=0.938 vaqt=0.14s
+[kd] d=20 ko'rilgan ulush=1.000 vaqt=0.14s
+[digits] euclidean uniform  test=0.9852
+[digits] euclidean distance test=0.9870
+[digits] manhattan uniform  test=0.9870
+[digits] manhattan distance test=0.9870
+[digits] cosine    uniform  test=0.9870
+[digits] cosine    distance test=0.9889
+[digits] sklearn k=3 euclid: 0.9852

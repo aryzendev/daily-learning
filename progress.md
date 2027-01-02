@@ -1,6 +1,6 @@
 # Progress
 
-Navbatdagi yo'nalish: 1 (Klassik ML)
+Navbatdagi yo'nalish: 2 (Deep Learning)
 
 > 2026-12-10 dan boshlab repo Machine Learning va Deep Learning'ga bag'ishlanadi.
 > Yo'nalishlar: 1 — Klassik ML, 2 — Deep Learning, 3 — Amaliy loyiha / matematik asos.
@@ -33,3 +33,4 @@ Navbatdagi yo'nalish: 1 (Klassik ML)
 | 2026-12-30 | 1 (Klassik ML) | Lasso, Elastic Net va K-fold kross-validatsiya: koordinata tushishi NumPy'da noldan; sklearn bilan koeffitsient farqi 4e-10, test MSE OLS 8.66 vs Lasso 1-SE 3.84 (ideal ≈4), Elastic Net korrelyatsiyali guruhni teng taqsimlaydi; diabetes'da Lasso OLS'dan yaxshi emas (halol natija) | [days/2026-12-30-lasso-kross-validatsiya](days/2026-12-30-lasso-kross-validatsiya) |
 | 2026-12-31 | 2 (Deep Learning) | Kichik Transformer: sababiy self-attention, MHA, pre-LN blok, pozitsion kodlash (PyTorch; attention torch SDPA/nn.MultiheadAttention bilan 1e-10 dan yaxshi mos; teskari aylantirish: sinusli 0.997, o'rganiladigan 1.000, pozitsiyasiz 0.005 exact; uzunlikka generalizatsiya yo'q) | [days/2026-12-31-mini-transformer](days/2026-12-31-mini-transformer) |
 | 2027-01-01 | 3 (Amaliy loyiha) | Nomutanosib sinflar (firibgarlik 1.2%): PR/AP/ROC-AUC va SMOTE NumPy'da noldan (sklearn bilan farq 0.0), xarajatga asoslangan chegara (xarajat 6705 → 3274), class_weight kalibratsiyani buzadi (o'rtacha ehtimol 0.235 vs 0.012), SMOTE sizishi AP'ni 0.198 → 0.312 ga shishiradi | [days/2027-01-01-nomutanosib-sinflar](days/2027-01-01-nomutanosib-sinflar) |
+| 2027-01-02 | 1 (Klassik ML) | k-NN va KD-daraxt: 3 metrika, vaznli ovoz, KD-daraxt NumPy'da noldan; sklearn bilan bashoratlar bir xil (wine test 0.963), shkalasiz 0.648; o'lchov la'nati: 2→200 o'lchovda aniqlik 0.933→0.622, KD-daraxt d≥12 da 94% masofani hisoblaydi | [days/2027-01-02-knn](days/2027-01-02-knn) |
